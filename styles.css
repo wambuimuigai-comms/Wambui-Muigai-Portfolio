@@ -80,18 +80,18 @@ p{margin:0 0 1em}
 
 .hero-visual{grid-area:visual;position:relative;overflow:hidden;min-height:560px}
 .arch{position:absolute;top:0;right:-8%;width:62%;height:58%;background:var(--violet);border-radius:0 0 0 999px;opacity:.9}
-.portrait{position:absolute;inset:0;z-index:1}
-.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.portrait{position:absolute;inset:5% 9% 0 9%;z-index:1;border-radius:999px 999px 0 0;overflow:hidden;background:var(--band);box-shadow:var(--shadow)}
+.portrait::after{content:"";position:absolute;inset:12px 12px 0;border:1.5px solid rgba(212,180,106,.85);border-bottom:0;border-radius:999px 999px 0 0;pointer-events:none;z-index:2}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
 .portrait-fallback{display:none}
 .portrait.empty{inset:7% 9% 0 9%;border-radius:999px 999px 0 0;overflow:hidden;background:
   radial-gradient(120% 70% at 50% 0%,rgba(212,180,106,.35),transparent 55%),
   linear-gradient(170deg,var(--lilac) 0%,var(--violet) 55%,var(--plum) 100%)}
-.portrait.empty::after{content:"";position:absolute;inset:14px 14px 0;border:1.5px solid rgba(212,180,106,.75);border-bottom:0;border-radius:999px 999px 0 0}
 .portrait.empty .portrait-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;color:#fff;gap:10px}
 .portrait-fallback span{font-family:var(--display);font-size:clamp(4rem,8vw,6.5rem);letter-spacing:.08em;line-height:1}
 .portrait-fallback small{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-soft)}
 .leaf-deco{position:absolute;z-index:2;right:2%;top:4%;width:150px;height:150px;color:#7C8B5A;transform:rotate(18deg);opacity:.9}
-.badge{position:absolute;z-index:3;right:6%;top:42%;width:120px;height:120px;display:grid;place-items:center}
+.badge{position:absolute;z-index:3;right:2%;top:44%;width:120px;height:120px;display:grid;place-items:center;background:var(--plum);border-radius:50%;box-shadow:0 10px 24px -10px rgba(43,22,64,.6)}
 .badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 28s linear infinite}
 .badge text{font-family:var(--sans);font-size:8.6px;letter-spacing:2.6px;fill:#fff;font-weight:600}
 .badge span{color:var(--gold-2);font-size:1.6rem}
@@ -144,6 +144,21 @@ p{margin:0 0 1em}
 .services p{font-size:.92rem;color:var(--muted);margin:0 0 6px;line-height:1.5}
 .services a{font-size:.82rem;font-weight:600;color:var(--violet);text-decoration:none}
 .services a:hover{color:var(--plum);text-decoration:underline;text-decoration-color:var(--gold-2)}
+
+.thumb img{object-position:center 30%}
+.project:nth-child(3) .thumb img{object-position:center 20%}
+
+/* ===== MOMENTS ===== */
+.moments{padding:0 0 96px}
+.moment-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:240px 240px;gap:16px}
+.moment-grid figure{margin:0;position:relative;border-radius:var(--r);overflow:hidden;background:var(--band)}
+.moment-grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.moment-grid figure:hover img{transform:scale(1.04)}
+.moment-grid .m-tall{grid-row:span 2}
+.moment-grid .m-tall img{object-position:42% 40%}
+.moment-grid .m-wide{grid-column:span 2}
+.moment-grid .m-wide img{object-position:center 35%}
+.moment-grid figcaption{position:absolute;left:12px;bottom:12px;background:rgba(250,247,252,.92);color:var(--plum);font-size:.75rem;font-weight:600;letter-spacing:.06em;padding:6px 12px;border-radius:999px;border-left:2px solid var(--gold)}
 
 /* ===== QUOTE BAND ===== */
 .quote-band{background:var(--band);overflow:hidden}
@@ -263,6 +278,11 @@ p{margin:0 0 1em}
   .quote-grid,.journey-grid{grid-template-columns:1fr;gap:28px}
   .quote{padding:48px 0 8px;grid-template-columns:48px 1fr}
   .qmark{font-size:5rem}
+  .moments{padding-bottom:64px}
+  .moment-grid{grid-template-columns:1fr 1fr;grid-template-rows:260px 180px 180px}
+  .moment-grid .m-tall{grid-column:span 2;grid-row:auto}
+  .moment-grid .m-wide{grid-column:span 2}
+  .hero-visual{min-height:520px}
   .still{height:220px;margin-top:8px}
   .still-sprig{width:110px;height:110px;bottom:120px;left:26%}
   .vase{width:64px;height:76px}

@@ -1,10 +1,11 @@
-Drop photos here with these exact names (JPG, ideally under 200 KB each):
+Photos used on the site (JPG, kept under ~200 KB each):
 
-beth.jpg     - professional portrait (portrait orientation, about 800x1000)
-event-1.jpg  - SPREAD Cross-Border Forum (large tile, landscape)
-event-2.jpg  - Kenya School of Government international convening
-event-3.jpg  - Humanitarian Advocacy Roundtable, Nairobi
-event-4.jpg  - DanChurchAid Kenya Annual Partner Review
-event-5.jpg  - Leadwood Centre Annual Diplomacy Forum
+hero.jpg       - main portrait (tall), IRSK 2025 Annual Conference podium
+project-1.jpg  - 01 SPREAD Cross-Border Programme (DanChurchAid Kenya session)
+project-2.jpg  - 02 IRSK 2025 Annual Conference (speaking from the floor)
+project-3.jpg  - 03 Storytelling for Impact (training session)
+project-4.jpg  - 04 DanChurchAid Kenya, Online (LinkedIn frame)
+moment-1..4    - "Moments" gallery
+og-image.jpg   - preview image when the link is shared (1200 px wide)
 
-Any missing photo falls back to a purple-and-gold design automatically.
+To swap a photo, replace the file with one of the same name.
