@@ -21,7 +21,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person",
@@ -33,6 +33,7 @@
 "affiliation":{"@type":"Organization","name":"Leadwood Centre for Diplomacy & Public Policy"},
 "alumniOf":[{"@type":"CollegeOrUniversity","name":"Kenyatta University"},{"@type":"CollegeOrUniversity","name":"USIU-Africa"}],
 "address":{"@type":"PostalAddress","addressLocality":"Nairobi","addressCountry":"KE"},
+"email":"mailto:bethwmuigai1992@gmail.com",
 "knowsLanguage":["English","Swahili"],
 "knowsAbout":["Diplomatic protocol","State visits","Strategic communications","Event management","Brand identity","Stakeholder engagement"],
 "sameAs":["https://www.linkedin.com/in/beth-wambui-muigai-b8bb4b249/"]}
@@ -41,19 +42,23 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
+<!-- Reusable leaf sprig -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sprig" viewBox="0 0 64 64"><path d="M10 56C22 42 34 28 54 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M22 42c-7-1-11-6-11-12 7 1 11 6 11 12zM30 33c-7-2-10-7-9-13 6 2 10 7 9 13zM38 24c-6-2-9-8-7-13 6 2 9 8 7 13zM26 38c6-4 12-4 16 1-6 4-12 4-16-1zM34 29c6-4 12-3 15 2-6 4-12 3-15-2zM42 20c5-4 11-3 13 1-5 4-11 3-13-1z" fill="currentColor" opacity=".9"/></symbol>
+</svg>
+
 <header class="nav" id="top">
   <div class="wrap nav-inner">
     <a href="#top" class="mark" aria-label="Beth Wambui Muigai, home">B<span>W</span>M</a>
     <nav aria-label="Main">
       <ul class="nav-links" id="navlinks">
-        <li><a href="#services">How I help</a></li>
-        <li><a href="#convenings">Convenings</a></li>
-        <li><a href="#results">Results</a></li>
-        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#journey">Journey</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <a class="btn btn-gold btn-sm nav-cta" data-mail="general" href="#contact">Start a conversation</a>
+    <a class="btn btn-plum btn-sm nav-cta" href="#contact">Start a conversation</a>
     <button class="menu" aria-expanded="false" aria-controls="navlinks" aria-label="Open menu"><span></span><span></span></button>
   </div>
 </header>
@@ -62,230 +67,220 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow">Strategic communications · Events · Protocol</p>
-      <h1><span class="sr">Beth Wambui Muigai — </span>Heads of State. Three countries. <em>Zero room for error.</em></h1>
-      <p class="lede">I'm Beth Wambui Muigai. I prepare high-stakes rooms for leaders across Africa, from State visits to cross-border policy forums, and make sure the message travels beyond them.</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" data-mail="general" href="#contact">Start a conversation</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/beth-wambui-muigai-b8bb4b249/" target="_blank" rel="me noopener">Connect on LinkedIn</a>
-      </div>
-      <p class="promise"><span class="dot" aria-hidden="true"></span> Nairobi-based · available across Africa · I reply within 24 hours (EAT)</p>
+  <div class="hero-grid">
+    <div class="hero-title">
+      <p class="kicker"><svg class="sprig-ico"><use href="#sprig"/></svg>Professional portfolio</p>
+      <h1 class="display" aria-label="Portfolio of Beth Wambui Muigai"><span>Port</span><span>folio</span></h1>
+      <p class="script">Protocol with purpose.<br>Stories that move people.</p>
     </div>
-    <figure class="portrait">
-      <div class="frame">
-        <img src="images/beth.jpg" alt="Portrait of Beth Wambui Muigai" width="560" height="700" fetchpriority="high" onerror="this.closest('.frame').classList.add('empty');this.remove()">
-        <span class="monogram" aria-hidden="true">BWM</span>
+
+    <div class="hero-visual">
+      <div class="arch" aria-hidden="true"></div>
+      <svg class="leaf-deco" aria-hidden="true"><use href="#sprig"/></svg>
+      <div class="portrait">
+        <img src="images/beth.jpg" alt="Beth Wambui Muigai" width="720" height="900" fetchpriority="high" onerror="this.parentNode.classList.add('empty');this.remove()">
+        <div class="portrait-fallback" aria-hidden="true"><span>BWM</span><small>Nairobi · Kenya</small></div>
       </div>
-      <figcaption>
-        <strong>Communications &amp; Events Lead</strong>
-        <span>DanChurchAid Kenya</span>
-      </figcaption>
-    </figure>
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="ring" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#ring">PROTOCOL · EVENTS · COMMUNICATIONS ·</textPath></text></svg>
+        <span>✦</span>
+      </div>
+    </div>
+
+    <div class="hello">
+      <p class="hello-small">Hello, I'm</p>
+      <p class="hello-name">Beth Wambui<br>Muigai</p>
+      <span class="rule" aria-hidden="true"></span>
+      <p>I prepare high-stakes rooms for leaders across Africa, from State visits to three-country policy forums, and make sure the message travels beyond them.</p>
+      <div class="cta-row">
+        <a class="btn btn-plum" href="#contact">Start a conversation</a>
+        <a class="btn btn-line" href="https://www.linkedin.com/in/beth-wambui-muigai-b8bb4b249/" target="_blank" rel="me noopener">LinkedIn</a>
+      </div>
+      <p class="promise"><span class="dot" aria-hidden="true"></span>Replies within 24 hours (EAT)</p>
+    </div>
   </div>
 </section>
 
-<!-- PROOF STRIP -->
+<!-- PROOF -->
 <section class="proof" aria-label="Track record in numbers">
   <div class="wrap proof-grid">
-    <div><b data-count="40" data-suffix="+">40+</b><span>national &amp; international engagements as Protocol Officer</span></div>
-    <div><b data-count="3">3</b><span>countries in one cross-border policy programme</span></div>
-    <div><b data-count="100" data-suffix="+">100+</b><span>participants at a single three-country forum</span></div>
-    <div><b data-count="90">90</b><span>days to build a policy centre's full brand</span></div>
+    <div><b data-count="40" data-suffix="+">40+</b><span>State &amp; international engagements</span></div>
+    <div><b data-count="3">3</b><span>countries in one policy forum</span></div>
+    <div><b data-count="100" data-suffix="+">100+</b><span>delegates at a single convening</span></div>
+    <div><b data-count="90">90</b><span>days to build a full brand</span></div>
   </div>
 </section>
 
-<!-- TRUST ROW -->
+<!-- PROJECTS + SERVICES -->
+<section class="duo" id="projects">
+  <div class="wrap duo-grid">
+    <div class="col">
+      <header class="col-head">
+        <p class="label">Selected</p>
+        <h2>Projects <svg class="sprig-ico lg" aria-hidden="true"><use href="#sprig"/></svg></h2>
+      </header>
+      <ol class="projects">
+        <li class="project">
+          <div class="p-meta">
+            <span class="num">01</span>
+            <h3>SPREAD Cross-Border Forum</h3>
+            <p>Policy dialogue · Kenya, South Sudan, Ethiopia</p>
+            <details><summary>View project <span aria-hidden="true">→</span></summary><p>Communications lead for a three-country dialogue in 2024 and 2025: 100+ participants, including government officials and donors.</p></details>
+          </div>
+          <div class="thumb t1"><img src="images/event-1.jpg" alt="SPREAD Cross-Border Forum" loading="lazy" decoding="async" onerror="this.remove()"><span class="t-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5s-1.2 6.1-3.8 8.5c-2.6-2.4-3.8-5.2-3.8-8.5S9.4 5.9 12 3.5z"/></svg></span></div>
+        </li>
+        <li class="project">
+          <div class="p-meta">
+            <span class="num">02</span>
+            <h3>KSG International Convenings</h3>
+            <p>Protocol · Kenya School of Government</p>
+            <details><summary>View project <span aria-hidden="true">→</span></summary><p>Protocol for the IIAS Conference 2024, APS-HRMnet Kenya 2024 and the Leadership Program for National Transformation launch with the diplomatic corps.</p></details>
+          </div>
+          <div class="thumb t2"><img src="images/event-2.jpg" alt="Kenya School of Government international convening" loading="lazy" decoding="async" onerror="this.remove()"><span class="t-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8l5.5-.8z"/></svg></span></div>
+        </li>
+        <li class="project">
+          <div class="p-meta">
+            <span class="num">03</span>
+            <h3>Leadwood Centre Brand</h3>
+            <p>Brand identity · Strategy · Website</p>
+            <details><summary>View project <span aria-hidden="true">→</span></summary><p>Full visual identity, brand guidelines and website in 90 days, plus the 2025–2028 strategic plan. It opened doors to 12 prospective partners.</p></details>
+          </div>
+          <div class="thumb t3"><img src="images/event-5.jpg" alt="Leadwood Centre for Diplomacy and Public Policy brand" loading="lazy" decoding="async" onerror="this.remove()"><span class="t-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18.5V7l8-3.5L20 7v11.5"/><path d="M8 20.5v-7h8v7M4 20.5h16"/></svg></span></div>
+        </li>
+        <li class="project">
+          <div class="p-meta">
+            <span class="num">04</span>
+            <h3>Humanitarian Advocacy Roundtable</h3>
+            <p>High-level event · Nairobi</p>
+            <details><summary>View project <span aria-hidden="true">→</span></summary><p>An engagement with UN officials, senior government representatives and international NGO leadership.</p></details>
+          </div>
+          <div class="thumb t4"><img src="images/event-3.jpg" alt="Humanitarian Advocacy Roundtable, Nairobi" loading="lazy" decoding="async" onerror="this.remove()"><span class="t-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span></div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="col" id="services">
+      <header class="col-head">
+        <p class="label">What I do</p>
+        <h2>Services <svg class="sun" viewBox="0 0 40 20" aria-hidden="true"><path d="M8 18a12 12 0 0 1 24 0M20 2v4M8.7 6.7l2.8 2.8M31.3 6.7l-2.8 2.8M2 18h4M34 18h4"/></svg></h2>
+      </header>
+      <ul class="services">
+        <li>
+          <span class="s-ico plum" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8l5.5-.8z"/></svg></span>
+          <div><h3>Diplomatic protocol</h3><p>State visits, ministerial convenings and delegations, handled discreetly and precisely.</p><a href="#contact" data-topic-link="protocol">Discuss a visit →</a></div>
+        </li>
+        <li>
+          <span class="s-ico gold" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5s-1.2 6.1-3.8 8.5c-2.6-2.4-3.8-5.2-3.8-8.5S9.4 5.9 12 3.5z"/></svg></span>
+          <div><h3>Multi-country convenings</h3><p>Pan-African forums that run to plan, to protocol and to donor standards.</p><a href="#contact" data-topic-link="convening">Plan a convening →</a></div>
+        </li>
+        <li>
+          <span class="s-ico plum" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
+          <div><h3>Corporate &amp; VIP events</h3><p>Physical, hybrid and virtual events, on time and on brand, from concept to close.</p><a href="#contact" data-topic-link="event">Brief me on your event →</a></div>
+        </li>
+        <li>
+          <span class="s-ico gold" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19c3-1 5-3 6-6l7-7a2.1 2.1 0 0 0-3-3l-7 7c-3 1-5 3-6 6z"/><path d="M13 7l4 4"/></svg></span>
+          <div><h3>Strategic communications</h3><p>Brand, narrative and thought leadership that earn the attention of policymakers and CEOs.</p><a href="#contact" data-topic-link="brand">Talk strategy →</a></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- STATEMENT BAND -->
+<section class="quote-band" aria-label="Philosophy">
+  <div class="wrap quote-grid">
+    <div class="quote">
+      <span class="qmark" aria-hidden="true">“</span>
+      <!-- Replace with a client testimonial when you have one (name + role, with permission). -->
+      <blockquote>
+        <p>The best convenings feel effortless to the people in the room. That calm is built months earlier, in the protocol, the planning and the story we choose to tell.</p>
+      </blockquote>
+      <p class="cite">— Beth Wambui Muigai, on high-level events</p>
+    </div>
+    <div class="still" aria-hidden="true">
+      <div class="still-arch"></div>
+      <svg class="still-sprig"><use href="#sprig"/></svg>
+      <div class="vase"></div>
+      <div class="plinth"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
 <section class="trust" aria-label="Institutions">
   <div class="wrap">
     <p>Engagements with delegations and leaders from</p>
-    <ul>
-      <li>United Nations</li><li>African Union</li><li>The Commonwealth</li><li>Kenya School of Government</li><li>DanChurchAid</li><li>Diplomatic Corps</li>
-    </ul>
+    <ul><li>United Nations</li><li>African Union</li><li>The Commonwealth</li><li>Kenya School of Government</li><li>DanChurchAid</li><li>Diplomatic Corps</li></ul>
   </div>
 </section>
 
-<!-- SERVICES -->
-<section class="section" id="services">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="eyebrow">How I can help you</p>
-      <h2>One partner for the room, the protocol and the message.</h2>
-    </header>
-    <div class="cards">
-      <article class="card">
-        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8l5.5-.8z"/></svg></span>
-        <p class="aud">Heads of State &amp; diplomatic offices</p>
-        <h3>Discreet, precise protocol</h3>
-        <p>State visits, ministerial convenings and delegations, handled to the minute and to the letter.</p>
-        <a class="link" data-mail="protocol" href="#contact">Discuss a visit <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="card">
-        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5s-1.2 6.1-3.8 8.5c-2.6-2.4-3.8-5.2-3.8-8.5S9.4 5.9 12 3.5z"/></svg></span>
-        <p class="aud">Pan-African &amp; international organisations</p>
-        <h3>Multi-country convenings</h3>
-        <p>Cross-border forums that run to plan, to protocol and to donor standards.</p>
-        <a class="link" data-mail="convening" href="#contact">Plan a convening <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="card">
-        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
-        <p class="aud">Corporate event planners</p>
-        <h3>High-level events, delivered</h3>
-        <p>Physical, hybrid and virtual events with VIP guests, on time and on brand.</p>
-        <a class="link" data-mail="event" href="#contact">Brief me on your event <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="card">
-        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18.5V7l8-3.5L20 7v11.5"/><path d="M8 20.5v-7h8v7M4 20.5h16"/></svg></span>
-        <p class="aud">CEOs &amp; institutions</p>
-        <h3>Brand &amp; message in 90 days</h3>
-        <p>Identity, strategy and thought-leadership that earn the attention of policymakers.</p>
-        <a class="link" data-mail="brand" href="#contact">Talk brand strategy <span aria-hidden="true">→</span></a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- CONVENINGS -->
-<section class="section tint" id="convenings">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="eyebrow">Signature convenings</p>
-      <h2>Rooms I have prepared.</h2>
-      <p class="sub">From State House to the border town: the same precision at every scale.</p>
-    </header>
-    <div class="gallery">
-      <figure class="tile big">
-        <div class="ph"><img src="images/event-1.jpg" alt="SPREAD Cross-Border Coordination and Reflection Forum" loading="lazy" decoding="async" onerror="this.remove()"></div>
-        <figcaption><span class="tag">Policy dialogue · 2024 &amp; 2025</span><h3>SPREAD Cross-Border Forum</h3><p>Kenya, South Sudan and Ethiopia. 100+ participants, including government officials and donors.</p></figcaption>
-      </figure>
-      <figure class="tile">
-        <div class="ph"><img src="images/event-2.jpg" alt="Kenya School of Government international convening" loading="lazy" decoding="async" onerror="this.remove()"></div>
-        <figcaption><span class="tag">Protocol · KSG</span><h3>International convenings</h3><p>IIAS Conference 2024, APS-HRMnet Kenya and the Leadership Program for National Transformation launch with the diplomatic corps.</p></figcaption>
-      </figure>
-      <figure class="tile">
-        <div class="ph"><img src="images/event-3.jpg" alt="Humanitarian Advocacy Roundtable, Nairobi" loading="lazy" decoding="async" onerror="this.remove()"></div>
-        <figcaption><span class="tag">High-level · Nairobi</span><h3>Humanitarian Advocacy Roundtable</h3><p>UN officials, senior government and international NGO leadership.</p></figcaption>
-      </figure>
-      <figure class="tile">
-        <div class="ph"><img src="images/event-4.jpg" alt="DanChurchAid Kenya Annual Partner Review Meeting" loading="lazy" decoding="async" onerror="this.remove()"></div>
-        <figcaption><span class="tag">Convening · DCA Kenya</span><h3>Annual Partner Review</h3><p>Three days, 24 partner organisations, one shared strategy.</p></figcaption>
-      </figure>
-      <figure class="tile">
-        <div class="ph"><img src="images/event-5.jpg" alt="Leadwood Centre Annual Diplomacy Forum" loading="lazy" decoding="async" onerror="this.remove()"></div>
-        <figcaption><span class="tag">Diplomacy · Leadwood Centre</span><h3>Annual Diplomacy Forum</h3><p>Communications lead for the inaugural forum.</p></figcaption>
-      </figure>
-    </div>
-    <div class="inline-cta">
-      <p>Planning something similar?</p>
-      <a class="btn btn-primary" data-mail="convening" href="#contact">Start a conversation</a>
-    </div>
-  </div>
-</section>
-
-<!-- RESULTS -->
-<section class="section" id="results">
-  <div class="wrap">
-    <header class="sec-head">
-      <p class="eyebrow">Results that outlast the event</p>
-      <h2>Rooms that run. Messages that travel.</h2>
-    </header>
-    <div class="results">
-      <article>
-        <b>90 days</b>
-        <h3>A policy centre, ready to be seen</h3>
-        <p>Built the Leadwood Centre's full identity, brand guidelines and website, then its 2025–2028 strategic plan, opening doors to 12 prospective partners.</p>
-      </article>
-      <article>
-        <b>−30%</b>
-        <h3>Planning time, cut across countries</h3>
-        <p>Created the DanChurchAid Events Management Toolkit, now the standard for branding, donor compliance and planning across country offices.</p>
-      </article>
-      <article>
-        <b>+85%</b>
-        <h3>Audience growth on LinkedIn</h3>
-        <p>Communications for 24 projects across 8 counties, with impact stories, video and photography from the field in Kakuma and Kalobeyei.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section class="section tint" id="about">
-  <div class="wrap about">
-    <div class="about-copy">
-      <p class="eyebrow">About Beth</p>
+<!-- JOURNEY -->
+<section class="journey" id="journey">
+  <div class="wrap journey-grid">
+    <div>
+      <p class="label">My journey</p>
       <h2>I understand the politics behind the protocol.</h2>
-      <p>For seven years I have told the stories of humanitarian, diplomatic and policy work across East Africa. At the Kenya School of Government I coordinated engagements with Heads of State, Cabinet Secretaries, Ambassadors and representatives of the UN, AU and Commonwealth.</p>
-      <p>Today I lead communications and events at DanChurchAid Kenya and communications at the Leadwood Centre for Diplomacy &amp; Public Policy. I work fluently in English and Kiswahili.</p>
-    </div>
-    <div class="about-side">
-      <h3>Career</h3>
-      <ol class="timeline">
-        <li><time>2025 – now</time><strong>Lead Communications</strong><span>Leadwood Centre for Diplomacy &amp; Public Policy</span></li>
-        <li><time>2024 – now</time><strong>Communications &amp; Events Lead</strong><span>DanChurchAid Kenya</span></li>
-        <li><time>2020 – 2024</time><strong>Corporate Communications &amp; Protocol Officer</strong><span>Kenya School of Government</span></li>
-      </ol>
-      <details>
+      <p>For seven years I've told the stories of humanitarian, diplomatic and policy work across East Africa. I've coordinated engagements with Heads of State, Cabinet Secretaries, Ambassadors and UN, AU and Commonwealth representatives. I work in English and Kiswahili.</p>
+      <details class="creds">
         <summary>Education &amp; certifications</summary>
-        <ul class="creds">
+        <ul>
           <li><strong>MA International Relations</strong>, Peace &amp; Security, USIU-Africa (in progress)</li>
           <li><strong>BA Economics &amp; Finance</strong>, Kenyatta University</li>
           <li><strong>Diploma in Journalism</strong>, Multimedia University of Kenya</li>
           <li>Global Diplomacy: The UN in the World, University of East London</li>
-          <li>Media Relations, Aga Khan University</li>
-          <li>Storytelling for Development, MS TCDC Arusha</li>
-          <li>Protection of Vulnerable Migrants, IOM</li>
-          <li>Achieving the SDGs, SDG Academy</li>
+          <li>Media Relations, Aga Khan University · Storytelling for Development, MS TCDC Arusha</li>
+          <li>Protection of Vulnerable Migrants, IOM · Achieving the SDGs, SDG Academy</li>
         </ul>
       </details>
-      <div class="skills" aria-label="Tools">
-        <span>Power BI</span><span>Google Analytics</span><span>Adobe Premiere</span><span>InDesign</span><span>Photoshop</span><span>DaVinci Resolve</span>
-      </div>
     </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact" id="contact">
-  <div class="wrap contact-grid">
-    <div>
-      <p class="eyebrow gold">Karibu</p>
-      <h2>Let's talk about your next room.</h2>
-      <p class="lede">Tell me the occasion, the date and who is in the room. I reply within 24 hours (EAT).</p>
-      <div class="topics" role="group" aria-label="What is it about?">
-        <button type="button" class="chip active" data-topic="general">General enquiry</button>
-        <button type="button" class="chip" data-topic="protocol">State or diplomatic visit</button>
-        <button type="button" class="chip" data-topic="convening">Multi-country convening</button>
-        <button type="button" class="chip" data-topic="event">Corporate event</button>
-        <button type="button" class="chip" data-topic="brand">Brand &amp; communications</button>
-      </div>
-      <div class="cta-row">
-        <a class="btn btn-gold" id="mailBtn" href="#">Email Beth</a>
-        <a class="btn btn-ghost-light" href="https://www.linkedin.com/in/beth-wambui-muigai-b8bb4b249/" target="_blank" rel="me noopener">Message on LinkedIn</a>
-      </div>
-    </div>
-    <ul class="contact-list">
-      <li><span>Email</span><a id="emailText" href="mailto:bethwmuigai1992@gmail.com">bethwmuigai1992@gmail.com</a> <button type="button" class="copy" id="copyBtn">Copy</button></li>
-      <li id="waRow"><span>WhatsApp</span><a id="waLink" href="#" target="_blank" rel="noopener">Send a message</a></li>
-      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/beth-wambui-muigai-b8bb4b249/" target="_blank" rel="me noopener">Beth Wambui Muigai</a></li>
-      <li><span>Based in</span>Nairobi, Kenya · available across Africa</li>
-    </ul>
+    <ol class="timeline">
+      <li><time>2025 – now</time><strong>Lead Communications</strong><span>Leadwood Centre for Diplomacy &amp; Public Policy</span></li>
+      <li><time>2024 – now</time><strong>Communications &amp; Events Lead</strong><span>DanChurchAid Kenya: 24 projects, 8 counties, LinkedIn +85%</span></li>
+      <li><time>2020 – 2024</time><strong>Corporate Communications &amp; Protocol Officer</strong><span>Kenya School of Government: 40+ State &amp; international engagements</span></li>
+    </ol>
   </div>
 </section>
 </main>
 
-<footer class="foot">
-  <div class="wrap foot-inner">
+<!-- CONTACT FOOTER -->
+<footer class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="c-lead">
+      <p class="label light">Let's convene</p>
+      <p class="c-script">Together</p>
+      <p class="c-sub">Have an occasion in mind, or just want to say hello? I'd love to hear from you.</p>
+      <div class="topics" role="group" aria-label="What is it about?">
+        <button type="button" class="chip active" data-topic="general">Say hello</button>
+        <button type="button" class="chip" data-topic="protocol">State visit</button>
+        <button type="button" class="chip" data-topic="convening">Convening</button>
+        <button type="button" class="chip" data-topic="event">Corporate event</button>
+        <button type="button" class="chip" data-topic="brand">Communications</button>
+      </div>
+      <a class="btn btn-gold" id="mailBtn" href="mailto:bethwmuigai1992@gmail.com">Email Beth</a>
+    </div>
+    <ul class="c-info">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg><a id="emailText" href="mailto:bethwmuigai1992@gmail.com">bethwmuigai1992@gmail.com</a><button type="button" class="copy" id="copyBtn">Copy</button></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Nairobi, Kenya · across Africa</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Replies within 24 hours (EAT)</span></li>
+    </ul>
+    <div class="c-social">
+      <p class="label light">Let's connect</p>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/beth-wambui-muigai-b8bb4b249/" target="_blank" rel="me noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M7 10v7M7 7v.01M11 17v-4a2 2 0 0 1 4 0v4M11 10v7"/></svg></a>
+        <a href="mailto:bethwmuigai1992@gmail.com" data-mail-icon aria-label="Email"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" rx="2"/><path d="M4.5 7.5 12 13l7.5-5.5"/></svg></a>
+        <a href="#" id="waIcon" target="_blank" rel="noopener" aria-label="WhatsApp" hidden><svg viewBox="0 0 24 24"><path d="M5 19l1.2-3.6A7.5 7.5 0 1 1 9 18.3z"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap foot-base">
     <span>© <span id="yr">2026</span> Beth Wambui Muigai</span>
-    <span>Protocol-grade precision, at every scale.</span>
     <a href="#top">Back to top ↑</a>
   </div>
 </footer>
 
 <div class="mobile-bar" aria-label="Quick contact">
-  <a class="btn btn-primary" data-mail="general" href="#contact">Email</a>
-  <a class="btn btn-gold" id="waBar" href="#" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn btn-plum" id="barMail" href="mailto:bethwmuigai1992@gmail.com">Email</a>
+  <a class="btn btn-gold" id="waBar" href="https://www.linkedin.com/in/beth-wambui-muigai-b8bb4b249/" target="_blank" rel="noopener">LinkedIn</a>
 </div>
 
 <script src="script.js"></script>
